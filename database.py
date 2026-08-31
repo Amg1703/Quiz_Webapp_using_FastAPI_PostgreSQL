@@ -10,7 +10,7 @@ from sqlalchemy.ext.declarative import declarative_base
 
 # FORMAT FOR DB URL 
 # URL_FOR_DATABASE =  postgres://{username_for_postgres_container}:{password_for_postgres_container}@{host_name}:{port}/{database_name_given_in_pgadmin}
-URL_FOR_DATABASE = 'postgres://postgres:postgres@localhost:5432/quiz_webapp_db'
+URL_FOR_DATABASE = 'postgresql+psycopg2://postgres:postgres@localhost:5432/quiz_webapp_db'
 
 # CREATING AN ENGINE OBJECT WHICH WILL HANDLE THE CORE CONNECTION WITH OUR DATABASE
 engine_object_for_db=create_engine(url=URL_FOR_DATABASE)
